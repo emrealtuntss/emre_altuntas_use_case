@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pet API Test Report</title>
+  <style>
+    :root { color-scheme: light; }
+    body { font-family: Helvetica, Arial, sans-serif; margin: 32px; background: #f6f8fb; color: #16202a; }
+    h1 { margin-bottom: 8px; }
+    .summary { display: grid; grid-template-columns: repeat(4, minmax(120px, 1fr)); gap: 12px; margin: 20px 0 28px; }
+    .card { background: #fff; border: 1px solid #d9e0e8; border-radius: 10px; padding: 14px; }
+    .label { font-size: 12px; text-transform: uppercase; color: #607080; }
+    .value { font-size: 24px; font-weight: 700; margin-top: 6px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d9e0e8; }
+    th, td { padding: 12px; border-bottom: 1px solid #e5eaf0; text-align: left; vertical-align: top; }
+    th { background: #eef3f8; }
+    pre { margin: 0; white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <h1>Pet API Test Report</h1>
+  <p>Generated at: 2026-03-19T09:21:52.343924+00:00</p>
+  <div class="summary">
+    <div class="card"><div class="label">Tests</div><div class="value">10</div></div>
+    <div class="card"><div class="label">Passed</div><div class="value">10</div></div>
+    <div class="card"><div class="label">Failed</div><div class="value">0</div></div>
+    <div class="card"><div class="label">Duration</div><div class="value">14.671s</div></div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Test</th>
+        <th>Status</th>
+        <th>Duration</th>
+        <th>Details</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>test_create_pet</td><td>passed</td><td>2.320s</td><td><pre></pre></td></tr><tr><td>test_create_pet_with_duplicate_id_overwrites_existing_record</td><td>passed</td><td>2.301s</td><td><pre></pre></td></tr><tr><td>test_create_pet_without_body_returns_405</td><td>passed</td><td>0.630s</td><td><pre></pre></td></tr><tr><td>test_delete_pet</td><td>passed</td><td>2.950s</td><td><pre></pre></td></tr><tr><td>test_delete_pet_with_nonexistent_id_returns_404</td><td>passed</td><td>0.568s</td><td><pre></pre></td></tr><tr><td>test_get_pet_by_id</td><td>passed</td><td>1.864s</td><td><pre></pre></td></tr><tr><td>test_get_pet_with_invalid_id_format_returns_404</td><td>passed</td><td>0.557s</td><td><pre></pre></td></tr><tr><td>test_get_pet_with_nonexistent_id_returns_404</td><td>passed</td><td>0.595s</td><td><pre></pre></td></tr><tr><td>test_update_pet</td><td>passed</td><td>2.291s</td><td><pre></pre></td></tr><tr><td>test_update_pet_without_body_returns_405</td><td>passed</td><td>0.595s</td><td><pre></pre></td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "generated_at_utc": "2026-03-19T09:21:52.343924+00:00",
+    "tests_run": 10,
+    "passed": 10,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "duration_seconds": 14.671
+  },
+  "tests": [
+    {
+      "id": "test_pet_api.PetApiTests.test_create_pet",
+      "name": "test_create_pet",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 2.32,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_create_pet_with_duplicate_id_overwrites_existing_record",
+      "name": "test_create_pet_with_duplicate_id_overwrites_existing_record",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 2.301,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_create_pet_without_body_returns_405",
+      "name": "test_create_pet_without_body_returns_405",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 0.63,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_delete_pet",
+      "name": "test_delete_pet",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 2.95,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_delete_pet_with_nonexistent_id_returns_404",
+      "name": "test_delete_pet_with_nonexistent_id_returns_404",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 0.568,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_get_pet_by_id",
+      "name": "test_get_pet_by_id",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 1.864,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_get_pet_with_invalid_id_format_returns_404",
+      "name": "test_get_pet_with_invalid_id_format_returns_404",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 0.557,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_get_pet_with_nonexistent_id_returns_404",
+      "name": "test_get_pet_with_nonexistent_id_returns_404",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 0.595,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_update_pet",
+      "name": "test_update_pet",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 2.291,
+      "details": null
+    },
+    {
+      "id": "test_pet_api.PetApiTests.test_update_pet_without_body_returns_405",
+      "name": "test_update_pet_without_body_returns_405",
+      "class_name": "PetApiTests",
+      "module": "test_pet_api",
+      "status": "passed",
+      "duration_seconds": 0.595,
+      "details": null
+    }
+  ]
+}
